@@ -1,0 +1,10 @@
+# Local environment and secret configuration
+.env
+.env.*
+!.env.example
+**/application-local.properties
+
+# Generated build output and installed dependencies
+**/node_modules/
+**/dist/
+**/target/
